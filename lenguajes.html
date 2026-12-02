@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Practica1 Web2 - Lenguajes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="lenguajes-page">
+
+  <canvas id="fondo" aria-hidden="true"></canvas>
+
+  <div class="principal">
+    <h1>Mi Primera pagina de angular</h1>
+    <div class="foto-wrap">
+      <img src="assets/foto-perfil.jpeg" alt="Foto de perfil" class="foto" />
+    </div>
+  </div>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="acerca.html">Acerca</a>
+    <a href="lenguajes.html" aria-current="page">Lenguajes</a>
+  </nav>
+
+  <div class="tarjeta ancha">
+    <h1>Lenguajes y herramientas que manejo</h1>
+    <p class="intro">Toca un icono para ver los proyectos que hice con él.</p>
+
+    <!--
+      CÓMO AGREGAR TUS PROYECTOS:
+      Dentro del panel de cada lenguaje/herramienta hay una lista <ul class="links">.
+      Copia una línea <li>...</li>, pega tu enlace en href y cambia el texto del <span>.
+      El número de la insignia en cada botón se actualiza solo.
+      Para quitar un panel de ejemplo, borra todos sus <li>: mostrará "Aún no hay proyectos aquí".
+    -->
+    <section class="grupo">
+      <h2>Lenguajes</h2>
+      <ul class="rejilla">
+        <li>
+          <button class="lang" type="button" id="btn-cpp" aria-expanded="false" aria-controls="panel-cpp" data-color="#3b8fd6">
+            <span class="icono"><img src="assets/lenguajes/cpp.png" alt="" /></span>
+            <span class="nombre">C++</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="lang" type="button" id="btn-csharp" aria-expanded="false" aria-controls="panel-csharp" data-color="#b36bd0">
+            <span class="icono"><img src="assets/lenguajes/csharp.png" alt="" /></span>
+            <span class="nombre">C#</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="lang" type="button" id="btn-js" aria-expanded="false" aria-controls="panel-js" data-color="#f7df1e">
+            <span class="icono"><img src="assets/lenguajes/js.png" alt="" /></span>
+            <span class="nombre">JavaScript</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="lang" type="button" id="btn-html" aria-expanded="false" aria-controls="panel-html" data-color="#e34f26">
+            <span class="icono"><img src="assets/lenguajes/html5.png" alt="" /></span>
+            <span class="nombre">HTML5</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="lang" type="button" id="btn-css" aria-expanded="false" aria-controls="panel-css" data-color="#3d6bff">
+            <span class="icono"><img src="assets/lenguajes/css3.png" alt="" /></span>
+            <span class="nombre">CSS3</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+      </ul>
+      <div class="paneles">
+      <div class="panel" id="panel-cpp" role="region" aria-labelledby="btn-cpp" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en C++</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="panel-csharp" role="region" aria-labelledby="btn-csharp" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en C#</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="panel-js" role="region" aria-labelledby="btn-js" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en JavaScript</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="panel-html" role="region" aria-labelledby="btn-html" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en HTML5</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="panel-css" role="region" aria-labelledby="btn-css" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en CSS3</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="grupo">
+      <h2>Herramientas</h2>
+      <ul class="rejilla">
+        <li>
+          <button class="lang" type="button" id="btn-github" aria-expanded="false" aria-controls="panel-github" data-color="#e6edf3">
+            <span class="icono"><img src="assets/lenguajes/github.png" alt="" /></span>
+            <span class="nombre">GitHub</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="lang" type="button" id="btn-herramienta" aria-expanded="false" aria-controls="panel-herramienta" data-color="#f5b83d">
+            <span class="icono"><img src="assets/lenguajes/herramienta.png" alt="" /></span>
+            <span class="nombre">Herramienta</span>
+            <span class="cuenta" aria-hidden="true">0</span>
+          </button>
+        </li>
+      </ul>
+      <div class="paneles">
+      <div class="panel" id="panel-github" role="region" aria-labelledby="btn-github" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos en GitHub</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="panel-herramienta" role="region" aria-labelledby="btn-herramienta" inert>
+        <div class="panel-int">
+          <div class="panel-caja">
+            <h3>Proyectos con esta herramienta</h3>
+            <ul class="links">
+            <li><a href="https://github.com/TU_USUARIO/proyecto-1" target="_blank" rel="noopener noreferrer"><span>Proyecto 1: cambia este nombre y enlace</span></a></li>
+            <li><a href="https://github.com/TU_USUARIO/proyecto-2" target="_blank" rel="noopener noreferrer"><span>Proyecto 2: cambia este nombre y enlace</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Redes: cambia TU_USUARIO por tu usuario de Instagram -->
+  <footer class="pie">
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <img src="assets/lenguajes/instagram.png" alt="" />
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -9,17 +9,22 @@
 </head>
 <body id="acerca-page">
 
+  <canvas id="fondo" aria-hidden="true"></canvas>
+
   <div class="principal">
     <h1>Mi Primera pagina de angular</h1>
-    <img src="assets/foto-perfil.jpeg" alt="Foto de perfil" class="foto" />
+    <div class="foto-wrap">
+      <img src="assets/foto-perfil.jpeg" alt="Foto de perfil" class="foto" />
+    </div>
   </div>
 
   <nav>
     <a href="index.html">Inicio</a>
-    <a href="acerca.html">Acerca</a>
+    <a href="acerca.html" aria-current="page">Acerca</a>
+    <a href="lenguajes.html">Lenguajes</a>
   </nav>
 
-  <div class="tarjeta">
+  <div class="tarjeta" data-tilt>
     <h1>Acerca de mí</h1>
 
     <div class="pasatiempos">
@@ -37,5 +42,13 @@
     </div>
   </div>
 
+  <!-- Redes: cambia TU_USUARIO por tu usuario de Instagram -->
+  <footer class="pie">
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <img src="assets/lenguajes/instagram.png" alt="" />
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
